@@ -1,0 +1,15 @@
+{
+  "slug": "specstream",
+  "name": "SpecStream",
+  "version": "1.4.0",
+  "summary": "Hosted SpecStream MCP for live web search and page reading. search_web answers a question from the live web with source URLs, read_pages returns the text of given pages, and list_web_searches and get_web_search read back earlier searches. Uses a SpecStream API key as a bearer token. Calls draw on your SpecStream credit. Grant only the individual tools you want.",
+  "publisher": "SpecStream",
+  "source_repo": "https://github.com/specstream/specstream-tools",
+  "endpoint": "https://api.specstream.ai/mcp",
+  "auth_mode": "bearer_token",
+  "privacy_url": "https://specstream.ai/privacy",
+  "terms_url": "https://specstream.ai/terms",
+  "license": "Proprietary service; see SpecStream Terms of Service",
+  "setup_instructions": "Create an API key under Agents & API at https://specstream.ai/workspace. A key that searches or reads pages needs the finds:spend scope and a spending limit above 0; set the lowest limit that fits. New accounts start with $2 of credit and no card. In Suparagent, connect this listing and save the key as its bearer token. The endpoint lists the full SpecStream tool set, including paid list building, research reports and link data. For web search, grant only search_web, read_pages, list_web_searches and get_web_search to the agents that need them. Do not paste the key into chat or a tool argument. Documentation: https://specstream.ai/docs/mcp",
+  "test_instructions": "Grant search_web to an agent and call it once with a short query such as {\"q\": \"Model Context Protocol\"}. A successful call returns web results with titles, URLs and snippets. An authentication error means the saved bearer token is missing or invalid. If the call is refused for spending, give the key the finds:spend scope and a spending limit above 0. Remove the grant if the agent does not need the search tool."
+}
